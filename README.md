@@ -2,10 +2,6 @@
 
 Open, independent LLM inference provider benchmark: serverless endpoints measured on end-to-end latency, p99 tail latency, streaming tokens per second and exact task accuracy. Every provider serves the same model (GLM 5.3 Flash) on the same paired micro-tasks, with the same request settings, at the same moment. Providers measured: Baseten, DeepInfra, Fireworks AI, Modal, Nebius, Novita AI, Parasail, Telnyx, Together AI and Z.AI.
 
-**Live leaderboard:** [openbenchmarks.com/inference](https://openbenchmarks.com/inference) · **Public dataset:** [`openbenchmarks/OB-Inference-Microtasks`](https://huggingface.co/datasets/openbenchmarks/OB-Inference-Microtasks)
-
-Published and maintained by **[OpenBenchmarks Labs](https://openbenchmarks.com)**.
-
 ## Methodology
 
 The benchmark compares single-user serverless inference endpoints across three short, deterministic task families:
@@ -18,7 +14,7 @@ Every provider receives paired streaming requests with fixed parameters (`harnes
 
 ## Tools evaluated
 
-10 serverless inference providers configured in [`tools/`](tools/README.md):
+10 serverless inference providers configured in 
 
 `baseten`, `deepinfra`, `fireworks`, `modal`, `nebius`, `novita`, `parasail`, `telnyx`, `together`, `zai`
 
@@ -26,8 +22,6 @@ Every provider receives paired streaming requests with fixed parameters (`harnes
 
 System prompt templates for all three task families are committed in `data/prompt_templates/`.
 
-- **Public split:** Published on Hugging Face at [`openbenchmarks/OB-Inference-Microtasks`](https://huggingface.co/datasets/openbenchmarks/OB-Inference-Microtasks).
-- **Held-out split:** The frozen evaluation set used for the published leaderboard stays private. Place local dataset files under `data/micro-single-task/` (gitignored) before running live benchmarks.
 
 See [`data/README.md`](data/README.md) for the directory layout, manifest format, and JSONL schema.
 
@@ -64,20 +58,4 @@ cp .env.example .env
 2. Run `.venv/bin/pytest`.
 3. Open a pull request.
 
-## Links
 
-- [Live leaderboard](https://openbenchmarks.com/inference)
-- [JSON API](https://openbenchmarks.com/api/benchmarks/inference)
-- [Hugging Face dataset](https://huggingface.co/datasets/openbenchmarks/OB-Inference-Microtasks)
-- [`llms.txt`](https://openbenchmarks.com/llms.txt)
-
-## Related benchmarks
-
-- [OB-Voice-Latency](https://github.com/openbenchmarks-labs/OB-Voice-Latency): Real PSTN voice-agent latency ([leaderboard](https://openbenchmarks.com/voice-agent-latency))
-- [OB-Document-Parsing-LegalQA](https://github.com/openbenchmarks-labs/OB-Document-Parsing-LegalQA): Document parsers on redlined legal contracts ([leaderboard](https://openbenchmarks.com/document-processing))
-- [OB-Code-Websearch](https://github.com/openbenchmarks-labs/OB-Code-Websearch): Web search APIs for coding agents ([leaderboard](https://openbenchmarks.com/web-search-for-coding-agents))
-- [All OpenBenchmarks leaderboards](https://openbenchmarks.com)
-
-## License
-
-MIT. See [LICENSE](LICENSE).
