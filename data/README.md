@@ -2,10 +2,6 @@
 
 This folder holds the system prompt templates (`prompt_templates/`) for the three task families. Question files are not committed to git.
 
-## Public vs. held-out evaluation sets
-
-- **Public split:** Published on Hugging Face at [`openbenchmarks/OB-Inference-Microtasks`](https://huggingface.co/datasets/openbenchmarks/OB-Inference-Microtasks).
-- **Held-out split (private):** The frozen evaluation set used for the published leaderboard stays private so providers cannot train on it. Place local dataset files under `data/micro-single-task/` (gitignored) to run the benchmark.
 
 ## Files and schema
 
